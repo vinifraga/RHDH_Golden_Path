@@ -64,30 +64,18 @@ spec:
         - projectName
         - clusterid
         - apikey
-    - title: Provide Information about deployment targets 
+    - title: Provide Information about deployment targets
       properties:
         namespace:
           title: k8s Namespace
-          type: string 
+          type: string
           default: demo-project
         argocdServer:
           title: ArgoCD Server
           type: string
-          #default: argocd-server.demo-project.svc:443
           default: openshift-gitops-server.openshift-gitops.svc:80
-        argocdUsername:
-          title: ArgoCD Username
-          type: string
-          default: admin
-        argocdPassword:
-          title: ArgoCD Password
-          type: string
-          description: The password for ArgoCD login
-          default: 4BxbuHDeyr8PpLT67IgRtQZVNqWkajv1
       required:
         - argocdServer
-        - argocdUsername
-        - argocdPassword
         - namespace
 
   steps:
