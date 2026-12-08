@@ -127,6 +127,7 @@ spec:
           projectName: ${{ parameters.projectName }}
           apikey: ${{ parameters.apikey }}
           clusterid: ${{ parameters.clusterid }}
+          argocdServer: ${{ parameters.argocdServer }}
 
     - id: deployManifests
       name: "Generating deployment manifests"
